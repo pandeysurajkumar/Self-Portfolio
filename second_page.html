@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suraj Kumar Pandey | Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <style>
+    .fade-section {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-white font-sans min-h-screen">
+  <!-- Navbar -->
+  <header class="bg-white dark:bg-slate-800 shadow-md fixed top-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="font-bold text-lg">Suraj Kumar Pandey</h1>
+      <nav class="space-x-4 text-sm font-semibold">
+        <a href="#home" class="hover:underline">Home</a>
+        <a href="#skills" class="hover:underline">Skills</a>
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+      <button id="themeToggle" class="ml-4 p-2 rounded-full bg-slate-200 dark:bg-slate-700">
+        <i id="moonIcon" data-lucide="moon"></i>
+        <i id="sunIcon" data-lucide="sun" class="hidden"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="home" class="pt-24">
+
+    <!-- Hero -->
+    <section class="relative bg-gradient-to-br from-indigo-700 via-purple-700 to-pink-700 text-white px-6 py-20 text-center">
+      <img src="min.jpg" alt="Suraj Kumar Pandey" class="w-32 h-60 rounded-xl mx-auto shadow-lg border-4 border-white object-cover" />
+      <h2 class="text-4xl md:text-6xl font-extrabold mt-4">Suraj Kumar Pandey</h2>
+      <p class="text-xl mt-2 h-8"><span id="typed"></span></p>
+      <div class="mt-5 flex justify-center gap-4">
+        <a href="FinalCV.pdf" download class="bg-white text-indigo-700 px-4 py-2 rounded-full font-semibold shadow inline-flex items-center gap-2 hover:scale-105 transition">
+          <i data-lucide="file-text" class="w-4 h-4"></i> Resume
+        </a>
+        <a href="#contact" class="border border-white text-white px-4 py-2 rounded-full hover:bg-white/20 transition">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- Skills, Stats, Experience, Education, Certifications -->
+    <section id="skills" class="px-6 py-20 max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+      <!-- Skills -->
+      <div class="fade-section bg-white dark:bg-slate-800 p-6 rounded-xl shadow">
+        <h3 class="text-xl font-bold mb-2">Skills</h3>
+        <ul class="list-disc text-sm ml-5 space-y-3">
+          <li><span class="font-semibold">C++, Java, Python</span></li>
+          <li><span class="font-semibold">Problem Solving &amp; Competitive Programming</span></li>
+          <li><span class="font-semibold">Data Structures &amp; Algorithms</span></li>
+          <li><span class="font-semibold">HTML, Tailwind CSS, JavaScript</span></li>
+          <li><span class="font-semibold">PHP, MySQL</span></li>
+          <li><span class="font-semibold">Java Swing, JavaFX</span></li>
+          <li><span class="font-semibold">Operating System</span></li>
+          <li><span class="font-semibold">Computer Networking</span></li>
+          <li><span class="font-semibold">Computer Architecture</span></li>
+          <li><span class="font-semibold">Git &amp; GitHub</span></li>
+        </ul>
+      </div>
+
+      <!-- Experience -->
+      <div class="fade-section bg-white dark:bg-slate-800 p-6 rounded-xl shadow">
+        <h3 class="text-xl font-bold mb-2">Experience</h3>
+        <p class="text-sm leading-6">
+          <strong>Software Engineering Virtual Experience Program</strong><br>
+          <span class="text-indigo-500">JPMorgan Chase & Co. (Forage)</span><br>
+          <em>Oct 2025 – Nov 2025</em><br>
+          Implemented Kafka-based event streaming pipelines by configuring producers and consumers, improving real-time data processing efficiency and reducing message latency by ~35%. Developed and validated RESTful APIs using controllers and H2 integration, achieving a 100% pass rate across required functional tests for data retrieval and persistence. Set up complete microservice project architecture, optimizing environment configuration and reducing backend service setup time by ~50% through structured automation and modular design. Tech stack used: Spring Boot (Apache Kafka, H2 Database, REST APIs, Backend Controllers).
+        </p>
+      </div>
+
+      <!-- Education -->
+      <div class="fade-section bg-white dark:bg-slate-800 p-6 rounded-xl shadow">
+        <h3 class="text-xl font-bold mb-2">Education</h3>
+        <ul class="text-sm list-disc ml-5 space-y-2">
+          <li><strong>B.Tech in CSE</strong>, Lovely Professional University (2023–2027)<br>Pursuing a Computer Science degree with a focus on software development, data structures, and algorithms.</li>
+          <li><strong>12th </strong>, MPS Science Collage, Bihar (2020–2022)<br>Completed 12th Board with a focus on PCM and a strong foundation in scientific principles.</li>
+        </ul>
+      </div>
+
+      <!-- GitHub Stats -->
+      <div class="fade-section bg-white dark:bg-slate-800 p-6 rounded-xl shadow lg:col-span-3">
+        <h3 class="text-xl font-bold mb-4">GitHub Stats</h3>
+        <div class="space-y-4">
+          <img id="githubStreak" src="https://streak-stats.demolab.com?user=pandeysurajkumar&theme=radical&border_radius=6" class="rounded-md mx-auto" alt="GitHub Streak" />
+        </div>
+      </div>
+
+      <!-- LeetCode Stats -->
+      <div class="fade-section bg-white dark:bg-slate-800 p-6 rounded-xl shadow lg:col-span-3">
+        <h3 class="text-xl font-bold mb-4">LeetCode Stats</h3>
+        <div class="flex flex-col items-center space-y-4">
+          <img id="leetcodeStats" src="https://leetcard.jacoblin.cool/suraj9973?theme=dark&font=Roboto&ext=activity" class="rounded-md" alt="LeetCode Stats" />
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="fade-section bg-white dark:bg-slate-800 p-6 rounded-xl shadow lg:col-span-3">
+        <h3 class="text-xl font-bold mb-2">Certifications</h3>
+        <ul class="text-sm list-disc ml-5 space-y-2">
+          <li><a href="https://www.freecodecamp.org/certification/pandeysurajkumar/responsive-web-design" class="text-indigo-600 hover:underline" target="_self">Responsive Web Design (FreeCodeCamp)</a></li>
+          <li><a href="https://pandeysurajkumar.github.io/certificate-page/acn_certificate.png" class="text-indigo-600 hover:underline" target="_self"> Advanced Computer Networks (NPTEL)</a></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/specialization/P1ZJOLW6J88X" class="text-indigo-600 hover:underline" target="_self"> Computer Communications | University of Colorado (Coursera)</a></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/verify/M0OVFZ39OS81" class="text-indigo-600 hover:underline" target="_self"> The Bits and Bytes of Computer Network | Google (Coursera)</a></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/verify/SR8RTWQVR30I" class="text-indigo-600 hover:underline" target="_self"> Introduction to Hardware and Operating Systems | IBM (Coursera)</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="px-6 py-16 max-w-6xl mx-auto space-y-10">
+      <h2 class="text-3xl font-bold text-center fade-section">Featured Projects</h2>
+      <div class="grid lg:grid-cols-2 gap-8">
+
+        <!-- Feedback Survey System -->
+        <div class="fade-section bg-white dark:bg-slate-800 rounded-xl shadow p-6">
+          <h3 class="text-2xl font-semibold text-indigo-600 mb-2">
+            Feedback Survey System
+          </h3>
+          <p class="text-sm leading-6 mb-3">
+            React.js, Node.js, Express, MongoDB, JWT | July 2025
+          </p>
+          <ul class="text-sm list-disc ml-5 mb-3">
+            <li>Designed responsive survey interface improving user participation.</li>
+            <li>Implemented secure JWT authentication with real-time feedback processing.</li>
+            <li>Built backend analytics system improving data-driven decisions by ~75%.</li>
+          </ul>
+          <a href="https://github.com/RK62021/Feedback_servey" class="text-indigo-600 inline-flex items-center gap-1 hover:underline">
+            GitHub <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Cultural Festival Website -->
+        <div class="fade-section bg-white dark:bg-slate-800 rounded-xl shadow p-6">
+          <h3 class="text-2xl font-semibold text-indigo-600 mb-2">
+            Cultural Festival Website
+          </h3>
+          <p class="text-sm leading-6 mb-3">
+            React 19, Vite 6, React DOM, React Spinners, ESLint | April 2025
+          </p>
+          <ul class="text-sm list-disc ml-5 mb-3">
+            <li>Built real-time event update system boosting engagement.</li>
+            <li>Optimized performance using React + Vite for faster load times.</li>
+            <li>Enhanced UX with animations and efficient rendering.</li>
+          </ul>
+          <a href="https://github.com/RK62021/CulturalFestivalwebsite" class="text-indigo-600 inline-flex items-center gap-1 hover:underline">
+            GitHub<i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- SupplySenseAI -->
+        <div class="fade-section bg-white dark:bg-slate-800 rounded-xl shadow p-6">
+          <h3 class="text-2xl font-semibold text-indigo-600 mb-2">
+            SupplySenseAI
+          </h3>
+          <p class="text-sm leading-6 mb-3">
+            React.js, Vite, Tailwind CSS, Node.js, Express, MongoDB, Python (Flask), ML | April 2025
+          </p>
+          <ul class="text-sm list-disc ml-5 mb-3">
+            <li>Developed full-stack supply chain intelligence platform.</li>
+            <li>Integrated ML-based demand prediction & stock optimization.</li>
+            <li>Created interactive dashboards with scalable backend services.</li>
+          </ul>
+          <a href="https://github.com/pandeysurajkumar/SupplySenseAI" class="text-indigo-600 inline-flex items-center gap-1 hover:underline">
+            GitHub <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- File System Recovery & Optimization Tool -->
+        <div class="fade-section bg-white dark:bg-slate-800 rounded-xl shadow p-6">
+          <h3 class="text-2xl font-semibold text-indigo-600 mb-2">
+            File System Recovery & Optimization Tool
+          </h3>
+          <p class="text-sm leading-6 mb-3">
+            C, HTML, CSS, JavaScript | System Programming Project
+          </p>
+          <ul class="text-sm list-disc ml-5 mb-3">
+            <li>Simulates file system operations with create, delete & recover features.</li>
+            <li>Implements deleted file tracking, recovery & defragmentation logic.</li>
+            <li>Provides real-time logging and space usage monitoring.</li>
+            <li>Includes structured backend (C) and interactive frontend interface.</li>
+          </ul>
+          <a href="https://github.com/pandeysurajkumar/File-System-Recovery-and-Optimization-Tool" class="text-indigo-600 inline-flex items-center gap-1 hover:underline">
+            GitHub <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="px-6 py-20 max-w-4xl mx-auto fade-section">
+      <h2 class="text-3xl font-bold text-center mb-8">Get In Touch</h2>
+      <div class="space-y-6 text-sm md:text-base">
+      <div class="flex items-center gap-3">
+        <i data-lucide="mail" class="w-5 h-5"></i>
+        <span>pandeysurajkumar265@gmail.com</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <i data-lucide="github" class="w-5 h-5"></i>
+        <a href="https://github.com/pandeysurajkumar" target="_blank" class="underline">github.com/pandeysurajkumar</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <i data-lucide="linkedin" class="w-5 h-5"></i>
+        <a href="https://www.linkedin.com/in/suraj-pandey265/" target="_blank" class="underline">LinkedIn Profile</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <i data-lucide="activity" class="w-5 h-5"></i>
+        <a href="https://leetcode.com/u/suraj9973/" target="_blank" class="underline">LeetCode Profile</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <i data-lucide="phone" class="w-5 h-5"></i>
+        <span>+91 9508470164</span>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-xs text-slate-500 dark:text-slate-400">
+    © 2025 Suraj Kumar Pandey | Built with HTML + Tailwind
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    lucide.createIcons();
+
+    new Typed('#typed', {
+      strings: ['Developer', 'Engineer', 'Problem Solver', 'Open Source Contributor'],
+      typeSpeed: 50,
+      backSpeed: 30,
+      backDelay: 1500,
+      loop: true,
+    });
+
+    const toggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const moonIcon = document.getElementById('moonIcon');
+    const sunIcon = document.getElementById('sunIcon');
+
+    function updateIcons(isDark) {
+      moonIcon.classList.toggle('hidden', isDark);
+      sunIcon.classList.toggle('hidden', !isDark);
+    }
+
+    function applyStoredTheme() {
+      const stored = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = stored ? stored === 'dark' : prefersDark;
+      html.classList.toggle('dark', isDark);
+      updateIcons(isDark);
+    }
+
+    applyStoredTheme();
+
+    toggle.addEventListener('click', () => {
+      const willBeDark = !html.classList.contains('dark');
+      html.classList.toggle('dark', willBeDark);
+      localStorage.setItem('theme', willBeDark ? 'dark' : 'light');
+      updateIcons(willBeDark);
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-section').forEach(el => observer.observe(el));
+
+    // Live Stats Refresh
+    window.addEventListener('load', () => {
+      const cb = `&cb=${Date.now()}`;
+      document.getElementById('githubStats').src += cb;
+      document.getElementById('githubStreak').src += cb;
+      document.getElementById('githubLangs').src += cb;
+      document.getElementById('leetcodeStats').src += cb;
+    });
+  </script>
+</body>
+</html>
